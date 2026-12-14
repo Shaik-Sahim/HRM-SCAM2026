@@ -272,6 +272,14 @@ export default function DocumentStudioView({ employees, company, onViewDocument 
             Generate official Offer Letters with CTC Annexures, Service Experience Certificates, and Relieving Clearance Orders
           </p>
         </div>
+        <a
+          href="/TSIT_Experience_And_Relieving_Letter_Template.docx"
+          download="TSIT_Experience_And_Relieving_Letter_Template.docx"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg shadow-cyan-500/20 transition-all shrink-0"
+        >
+          <Download className="w-4 h-4" />
+          Download Experience &amp; Relieving Word (.docx)
+        </a>
       </div>
 
       {/* Mode Navigation Tabs */}

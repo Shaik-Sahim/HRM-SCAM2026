@@ -10,7 +10,8 @@ import {
   ShieldCheck,
   Award,
   ChevronRight,
-  FileBadge
+  FileBadge,
+  Download
 } from 'lucide-react';
 
 export default function Sidebar({ activeTab, setActiveTab, company, stats }) {
@@ -86,6 +87,30 @@ export default function Sidebar({ activeTab, setActiveTab, company, stats }) {
             </span>
             <span>100% Tax Compliant</span>
           </div>
+        </div>
+
+        {/* Downloadable Word Letter Template */}
+        <div className="p-3.5 rounded-xl bg-gradient-to-b from-cyan-950/40 to-slate-900/70 border border-cyan-500/30 shadow-inner space-y-2.5">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <FileText className="w-4 h-4 text-cyan-400" />
+              <span className="text-xs font-semibold text-slate-100">Word Letterhead</span>
+            </div>
+            <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+              .DOCX
+            </span>
+          </div>
+          <p className="text-[11px] text-slate-400 leading-relaxed">
+            Editable Experience &amp; Relieving letters in 1 Word template with header, footer &amp; signature.
+          </p>
+          <a
+            href="/TSIT_Experience_And_Relieving_Letter_Template.docx"
+            download="TSIT_Experience_And_Relieving_Letter_Template.docx"
+            className="w-full flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg text-[11px] font-bold bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-sm transition-all"
+          >
+            <Download className="w-3.5 h-3.5" />
+            Download Word (.docx)
+          </a>
         </div>
       </div>
 
