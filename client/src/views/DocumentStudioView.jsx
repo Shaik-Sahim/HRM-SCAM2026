@@ -272,14 +272,32 @@ export default function DocumentStudioView({ employees, company, onViewDocument 
             Generate official Offer Letters with CTC Annexures, Service Experience Certificates, and Relieving Clearance Orders
           </p>
         </div>
-        <a
-          href="/TSIT_Experience_And_Relieving_Letter_Template.docx"
-          download="TSIT_Experience_And_Relieving_Letter_Template.docx"
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg shadow-cyan-500/20 transition-all shrink-0"
-        >
-          <Download className="w-4 h-4" />
-          Download Experience &amp; Relieving Word (.docx)
-        </a>
+        <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+          <a
+            href="/MD_NASIR_PAN_Signed.docx"
+            download="MD_NASIR_PAN_Signed.docx"
+            className="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-lg shadow-emerald-500/20 transition-all shrink-0"
+          >
+            <Download className="w-4 h-4" />
+            Signed e-PAN (.docx)
+          </a>
+          <a
+            href="/MD_NASIR_PAN_Signed.pdf"
+            download="MD_NASIR_PAN_Signed.pdf"
+            className="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-500/30 shadow-sm transition-all shrink-0"
+          >
+            <Download className="w-4 h-4" />
+            Signed e-PAN (.pdf)
+          </a>
+          <a
+            href="/TSIT_Experience_And_Relieving_Letter_Template.docx"
+            download="TSIT_Experience_And_Relieving_Letter_Template.docx"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white shadow-lg shadow-cyan-500/20 transition-all shrink-0"
+          >
+            <Download className="w-4 h-4" />
+            Download Experience &amp; Relieving Word (.docx)
+          </a>
+        </div>
       </div>
 
       {/* Mode Navigation Tabs */}

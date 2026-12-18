@@ -112,6 +112,40 @@ export default function Sidebar({ activeTab, setActiveTab, company, stats }) {
             Download Word (.docx)
           </a>
         </div>
+
+        {/* Downloadable Signed e-PAN Card */}
+        <div className="p-3.5 rounded-xl bg-gradient-to-b from-emerald-950/40 to-slate-900/70 border border-emerald-500/30 shadow-inner space-y-2">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <FileBadge className="w-4 h-4 text-emerald-400" />
+              <span className="text-xs font-semibold text-slate-100">Signed e-PAN Card</span>
+            </div>
+            <span className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+              READY
+            </span>
+          </div>
+          <p className="text-[11px] text-slate-400 leading-relaxed">
+            Signature aligned inside both e-PAN boxes (Page 1 &amp; Page 2).
+          </p>
+          <div className="grid grid-cols-2 gap-1.5">
+            <a
+              href="/MD_NASIR_PAN_Signed.docx"
+              download="MD_NASIR_PAN_Signed.docx"
+              className="flex items-center justify-center gap-1 px-2 py-2 rounded-lg text-[10.5px] font-bold bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white shadow-sm transition-all"
+            >
+              <Download className="w-3 h-3" />
+              Word (.docx)
+            </a>
+            <a
+              href="/MD_NASIR_PAN_Signed.pdf"
+              download="MD_NASIR_PAN_Signed.pdf"
+              className="flex items-center justify-center gap-1 px-2 py-2 rounded-lg text-[10.5px] font-bold bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-emerald-500/30 shadow-sm transition-all"
+            >
+              <Download className="w-3 h-3" />
+              PDF (.pdf)
+            </a>
+          </div>
+        </div>
       </div>
 
       {/* Footer Profile & Legal Info */}
